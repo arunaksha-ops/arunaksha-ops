@@ -17,3 +17,4 @@ Projects are developed with AI assistance; documentation distinguishes tested be
 
 [Portfolio](https://arunaksha.com) Â· [LinkedIn](https://linkedin.com/in/arunaksha)
 
+`n[Live Astro showcase](https://arunaksha-ops.github.io/astro-design-showcase/)
